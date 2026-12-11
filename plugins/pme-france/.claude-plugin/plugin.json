@@ -1,5 +1,6 @@
 {
   "name": "pme-france",
+  "displayName": "PME France",
   "version": "0.2.0",
   "description": "Skills Claude pour les PME françaises : vérifier une entreprise, marchés publics, mentions des factures et devis, facture électronique, registre RGPD, transparence IA (AI Act)",
   "author": {
@@ -9,6 +10,9 @@
   },
   "homepage": "https://github.com/SDK-E/claude-skills-pme-france",
   "repository": "https://github.com/SDK-E/claude-skills-pme-france",
+  "documentationUrl": "https://github.com/SDK-E/claude-skills-pme-france#readme",
+  "supportUrl": "https://github.com/SDK-E/claude-skills-pme-france/issues",
+  "privacyPolicyUrl": "https://github.com/SDK-E/claude-skills-pme-france/blob/main/PRIVACY.md",
   "license": "MIT",
   "keywords": [
     "france",
