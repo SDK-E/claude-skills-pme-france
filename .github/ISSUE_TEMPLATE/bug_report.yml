@@ -1,0 +1,30 @@
+name: Bug report
+description: A skill gave a wrong, outdated or unsourced answer
+labels: [bug]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: "verifier-entreprise"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Your request, and what the skill answered.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: Link an official source if the answer was factually wrong.
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: Where you used it
+      placeholder: "Claude Code 2.x, claude.ai, other agent"

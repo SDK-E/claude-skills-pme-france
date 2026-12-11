@@ -1,0 +1,15 @@
+{
+  "name": "sdk-pme-france",
+  "description": "Skills Claude pour les PME françaises, par SDK Enterprises",
+  "owner": {
+    "name": "SDK Enterprises",
+    "email": "hello@sdk.enterprises"
+  },
+  "plugins": [
+    {
+      "name": "pme-france",
+      "source": "./plugins/pme-france",
+      "description": "Vérifier une entreprise française et suivre les marchés publics, avec des données publiques officielles"
+    }
+  ]
+}

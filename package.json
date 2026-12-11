@@ -1,0 +1,26 @@
+{
+  "name": "claude-skills-pme-france",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Agent Skills for French small businesses",
+  "license": "MIT",
+  "author": "SDK Enterprises <hello@sdk.enterprises> (https://sdk.enterprises)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SDK-E/claude-skills-pme-france.git"
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "validate:skills": "for d in plugins/*/skills/*/; do uvx --from skills-ref agentskills validate \"$d\" || exit 1; done",
+    "validate:plugin": "claude plugin validate . && claude plugin validate plugins/pme-france --profile directory",
+    "package": "rm -rf dist && mkdir -p dist && cd plugins/pme-france/skills && for d in */; do zip -qr \"../../../dist/${d%/}.zip\" \"${d%/}\"; done",
+    "check": "npm run format:check && npm run validate:skills && npm run validate:plugin"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

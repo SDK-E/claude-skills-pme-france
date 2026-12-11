@@ -1,0 +1,14 @@
+{
+  "name": "pme-france",
+  "version": "0.1.0",
+  "description": "Skills Claude pour les PME françaises : vérifier une entreprise (Sirene, BODACC) et suivre les marchés publics (BOAMP, DECP)",
+  "author": {
+    "name": "SDK Enterprises",
+    "email": "hello@sdk.enterprises",
+    "url": "https://sdk.enterprises"
+  },
+  "homepage": "https://github.com/SDK-E/claude-skills-pme-france",
+  "repository": "https://github.com/SDK-E/claude-skills-pme-france",
+  "license": "MIT",
+  "keywords": ["france", "pme", "sirene", "bodacc", "marches-publics", "boamp", "decp"]
+}

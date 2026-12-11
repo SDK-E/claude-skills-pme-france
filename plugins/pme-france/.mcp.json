@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "france-entreprises": {
+      "type": "http",
+      "url": "https://mcp-france.sdk.enterprises/mcp"
+    },
+    "marches-publics": {
+      "type": "http",
+      "url": "https://mcp-marches.sdk.enterprises/mcp"
+    }
+  }
+}

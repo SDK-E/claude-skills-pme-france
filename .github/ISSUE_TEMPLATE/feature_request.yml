@@ -1,0 +1,16 @@
+name: New skill or improvement
+description: Suggest a skill for French small businesses, or a change to one
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need to do?
+      description: Describe the task, not the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Official sources or public data
+      description: Links to the rules or datasets the skill should rely on.

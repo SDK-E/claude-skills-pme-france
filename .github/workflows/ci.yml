@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Validate skills and plugin
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+          cache: npm
+      - uses: astral-sh/setup-uv@v7
+      - run: npm ci
+      - name: Install Claude Code (for plugin validation)
+        run: npm install --global @anthropic-ai/claude-code
+      - run: npm run format:check
+      - run: npm run validate:skills
+      - run: npm run validate:plugin
+      - name: Package skills
+        run: npm run package && ls -l dist
