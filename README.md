@@ -57,7 +57,7 @@ Copiez le dossier du skill (par exemple `plugins/pme-france/skills/verifier-entr
 
 ## Confidentialité
 
-Les skills sont des fichiers d'instructions : ils ne collectent rien. Le plugin Claude Code ajoute deux serveurs MCP publics, exploités par SDK Enterprises, qui ne stockent ni les requêtes ni les réponses. Voir leurs politiques : [France companies](https://github.com/SDK-E/mcp-france-entreprises/blob/main/PRIVACY.md) et [French public tenders](https://github.com/SDK-E/mcp-marches-publics/blob/main/PRIVACY.md).
+Les skills sont des fichiers d'instructions : ils ne collectent rien. Le plugin Claude Code ajoute deux serveurs MCP publics, exploités par SDK Enterprises, qui ne stockent ni les requêtes ni les réponses. Voir leurs politiques : [France companies](https://github.com/SDK-E/mcp-france-entreprises/blob/main/PRIVACY.md) et [French public tenders](https://github.com/SDK-E/mcp-marches-publics/blob/main/PRIVACY.md). Détails : [PRIVACY.md](PRIVACY.md).
 
 ## Contribuer
 

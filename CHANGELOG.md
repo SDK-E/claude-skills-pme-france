@@ -4,6 +4,11 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Added
+
+- `PRIVACY.md` for the plugin and its skills, linking both MCP servers' policies.
+- Plugin directory fields in `plugin.json`: `displayName`, `documentationUrl`, `supportUrl` and `privacyPolicyUrl`.
+
 ## [0.2.0] - 2026-12-11
 
 ### Added
