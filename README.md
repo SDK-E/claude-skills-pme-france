@@ -48,6 +48,10 @@ Copiez le dossier du skill (par exemple `plugins/pme-france/skills/verifier-entr
 - **Pas d'invention** : si un outil manque ou ne renvoie rien, le skill le dit.
 - **Données personnelles** : seulement ce que les registres publics publient.
 
+## Confidentialité
+
+Les skills sont des fichiers d'instructions : ils ne collectent rien. Le plugin Claude Code ajoute deux serveurs MCP publics, exploités par SDK Enterprises, qui ne stockent ni les requêtes ni les réponses. Voir leurs politiques : [France companies](https://github.com/SDK-E/mcp-france-entreprises/blob/main/PRIVACY.md) et [French public tenders](https://github.com/SDK-E/mcp-marches-publics/blob/main/PRIVACY.md).
+
 ## Contribuer
 
 Voir [CONTRIBUTING.md](CONTRIBUTING.md). La CI valide chaque `SKILL.md` avec la [bibliothèque de référence Agent Skills](https://github.com/agentskills/agentskills) et le manifeste du plugin avec `claude plugin validate`.
