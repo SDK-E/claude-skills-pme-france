@@ -10,11 +10,19 @@ metadata:
 
 # Registre des activités de traitement (RGPD, article 30)
 
-Le but est de produire des fiches de registre claires et complètes, que l'entreprise peut coller dans le modèle de la CNIL ou dans son propre outil. Ce skill aide à documenter : ce n'est pas un avis juridique, et il ne remplace pas un délégué à la protection des données (DPO) quand l'entreprise en a un.
+> **Aide pratique, pas un avis juridique.** Ce skill s'appuie sur des sources officielles vérifiées le 11 décembre 2026. Les règles changent : vérifiez la source citée avant toute décision importante, et consultez un professionnel (DPO, avocat) pour un cas particulier.
+
+Le but est de produire des fiches de registre claires et complètes, que l'entreprise peut coller dans le modèle de la CNIL ou dans son propre outil. Il ne remplace pas le délégué à la protection des données (DPO) quand l'entreprise en a un.
+
+## Dans chaque réponse
+
+- Commence par une ligne : « Aide pratique, pas un avis juridique (sources vérifiées le 11/12/2026). »
+- Donne, à côté de chaque montant, taux, délai ou date, le lien de sa source officielle (liens ci-dessous).
+- Termine par la liste des sources utilisées, avec leur lien.
 
 ## Qui doit tenir un registre
 
-Toutes les organisations qui traitent des données personnelles. Les organisations de moins de 250 salariés ont une exemption partielle, mais elle est très limitée : elles doivent quand même inscrire les traitements non occasionnels (paie, clients, prospects…), ceux qui présentent un risque et ceux qui portent sur des données sensibles. En pratique, la CNIL recommande d'inscrire tout traitement en cas de doute.
+Toutes les organisations qui traitent des données personnelles ([RGPD, article 30](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016R0679)). Les organisations de moins de 250 salariés ont une exemption partielle, mais elle est très limitée : elles doivent quand même inscrire les traitements non occasionnels (paie, clients, prospects…), ceux qui présentent un risque et ceux qui portent sur des données sensibles. En pratique, la CNIL recommande d'inscrire tout traitement en cas de doute ([CNIL](https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement)).
 
 ## Étapes
 
@@ -49,7 +57,7 @@ Pour un assistant IA, un chatbot ou un outil qui traite des données personnelle
 
 ## Limites
 
-- Ne fixe pas une durée de conservation au hasard. Utilise les référentiels de la CNIL ou une obligation légale citée, sinon écris `[à définir]`.
+- Ne fixe pas une durée de conservation au hasard. Utilise les référentiels de la CNIL ou une obligation légale citée, avec leur lien, sinon écris `[à définir]`.
 - Un traitement à risque élevé (surveillance, données sensibles à grande échelle, profilage) peut exiger une analyse d'impact (AIPD). Signale-le et recommande un professionnel.
 
 ## Sources officielles (vérifiées le 11 décembre 2026)

@@ -1,6 +1,8 @@
 # Mentions types
 
-À adapter au ton de l'entreprise. Ces textes sont des propositions, pas des formules imposées par le règlement.
+> Aide pratique, pas un avis juridique. Sources officielles vérifiées le 11 décembre 2026.
+
+À adapter au ton de l'entreprise. Ces textes sont des propositions, pas des formules imposées par le [règlement (UE) 2024/1689](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R1689).
 
 ## Chatbot ou assistant sur un site
 
