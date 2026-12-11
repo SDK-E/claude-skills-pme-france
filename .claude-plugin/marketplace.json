@@ -9,7 +9,7 @@
     {
       "name": "pme-france",
       "source": "./plugins/pme-france",
-      "description": "Vérifier une entreprise française et suivre les marchés publics, avec des données publiques officielles"
+      "description": "Vérifier une entreprise, suivre les marchés publics, factures conformes, facture électronique, registre RGPD et transparence IA"
     }
   ]
 }
