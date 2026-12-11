@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Added
+
+- `mentions-facture-devis`: checks or drafts invoices, quotes and B2B terms of sale against French mandatory mentions, payment terms and late-payment rules.
+- `facturation-electronique`: readiness diagnosis and dated action plan for the French e-invoicing and e-reporting mandate, with the 2026 penalties.
+- `registre-rgpd`: GDPR Article 30 record entries, one per purpose, following the CNIL model.
+- `transparence-ia`: EU AI Act Article 50 obligations and ready-to-use disclosure texts.
+
 ## [0.1.0] - 2026-12-11
 
 ### Added
