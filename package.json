@@ -18,7 +18,7 @@
     "check": "npm run format:check && npm run validate:skills && npm run validate:plugin"
   },
   "devDependencies": {
-    "prettier": "^3.10.2"
+    "prettier": "^3.10.3"
   },
   "engines": {
     "node": ">=24"
